@@ -1,4 +1,4 @@
-public class Customer extends user{
+public class Customer extends User {
 
     @Override
     public String getRole(){
