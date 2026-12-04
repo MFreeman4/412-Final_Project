@@ -9,7 +9,7 @@ public class EquipmentGUI {
     public EquipmentGUI(){
         jFrame = new JFrame();
         buttonPanel = new JPanel();
-        ShowEquipmentButton = new JButton("Show Equipments");
+        ShowEquipmentButton = new JButton("Show Equipment");
 
     }
 

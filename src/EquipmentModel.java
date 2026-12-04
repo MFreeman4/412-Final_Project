@@ -6,6 +6,6 @@ public class EquipmentModel {
 
     public static ArrayList<Equipment> getAllEquipment() {
 
-        return Equipment;
+        return null;
     }
 }
